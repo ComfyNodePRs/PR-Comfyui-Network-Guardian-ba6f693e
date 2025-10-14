@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy this file to config.json and customize as needed",
+  "fallback_directory": null,
+  "max_retries": 3,
+  "retry_delay_seconds": 1,
+  "network_indicators": ["Z:", "\\\\", "/mnt/", "/Volumes/", "smb://", "cifs://", "nfs://"],
+  "log_to_file": true,
+  "verbose": false,
+  "enable_network_signal": true,
+  "network_signal_port": 8190
+}

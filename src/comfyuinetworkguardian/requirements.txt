@@ -1,0 +1,5 @@
+# No required dependencies!
+# Network Guardian uses only Python standard library
+
+# Optional dependencies for enhanced features:
+# pywin32  # For better Windows network drive detection (Windows only)

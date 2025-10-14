@@ -1,0 +1,18 @@
+[Unit]
+Description=ComfyUI Network Signal Notifier
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# EDIT THIS: Change to your username
+User=YOUR_USERNAME
+
+# EDIT THIS: Change to the actual path where you saved server_signal_notifier.py
+ExecStart=/usr/bin/python3 /home/YOUR_USERNAME/server_signal_notifier.py
+
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
