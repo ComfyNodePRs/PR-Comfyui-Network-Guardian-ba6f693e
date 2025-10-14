@@ -2,6 +2,7 @@ ComfyUI Network Guardian 🛡️
 Never lose work to network interruptions again.
 Network Guardian is a ComfyUI custom node that protects your workflows from network failures by intercepting file operations, implementing retry logic, and automatically falling back to local storage when network paths become unavailable.
 🎯 Problem Solved
+
 Have you ever:
 
 Lost hours of rendering because your NAS went to sleep?
